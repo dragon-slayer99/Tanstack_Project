@@ -1,0 +1,27 @@
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  height: 90vh;
+  width: 80%;
+  margin: auto;
+}
+
+.title {
+  font-size: 5rem;
+  font-weight: 900;
+  text-align: center;
+  width: 70%;
+  max-width: 800px;
+  line-break: balance;
+  line-height: 1.1;
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  font-size: 1.25rem;
+  width: 80%;
+  text-align: center;
+}
+

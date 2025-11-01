@@ -1,0 +1,42 @@
+.container {
+  padding: 20px;
+  width: 60%;
+  margin: auto;
+  border: 1px solid var(--primary-50);
+  border-radius: 10px;
+}
+
+.title {
+  font-size: 1.45rem;
+  margin-bottom: 10px;
+  text-align: center;
+  color: var(--text-400);
+}
+
+.label {
+  dominant-baseline: middle;
+  text-anchor: middle;
+  fill: var(--text-500);
+  font-size: 2rem;
+  font-style: italic;
+}
+
+@media (max-width: 800px) {
+  .container {
+    padding: 10px;
+    width: 90%;
+  }
+
+  .title {
+    font-size: 1.25rem;
+    margin-bottom: 8px;
+  }
+
+  .label {
+    dominant-baseline: middle;
+    text-anchor: middle;
+    fill: var(--text-500);
+    font-size: 2rem;
+    font-style: italic;
+  }
+}
