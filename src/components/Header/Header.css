@@ -45,6 +45,7 @@
   border-radius: 30px;
   border: 2px solid transparent;
   transition: all 0.7s ease;
+  /* font-family: var(--font-primary); */
 
   display: flex;
   align-items: center;

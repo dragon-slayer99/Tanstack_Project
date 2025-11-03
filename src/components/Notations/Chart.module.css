@@ -2,13 +2,13 @@
   padding: 20px;
   width: 60%;
   margin: auto;
-  /* border: 1px solid var(--primary-50); */
-  border-radius: 10px;
+  border: 2px solid var(--accent-100);
+  /* border-radius: 10px; */
 }
 
 .title {
   font-size: clamp(1.45rem, 4vw, 3rem);
-  margin-bottom: 1.3rem;
+  margin-bottom: 0.8rem;
   text-align: center;
   color: var(--text-400);
 }
@@ -27,12 +27,4 @@
     width: 90%;
   }
 
-
-  .label {
-    dominant-baseline: middle;
-    text-anchor: middle;
-    fill: var(--text-500);
-    font-size: 2rem;
-    font-style: italic;
-  }
 }

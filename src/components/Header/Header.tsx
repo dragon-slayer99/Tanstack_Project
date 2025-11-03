@@ -10,7 +10,7 @@ function Header() {
   const [toggle, setToggle] = useState(false);
 
   return (
-    <>
+    <header>
       <nav className="navbar">
         <div className="nav-container">
           <a href="" className="navbar-logo">
@@ -37,7 +37,7 @@ function Header() {
           </ul>
         </div>
       </nav>
-    </>
+    </header>
   )
 }
 export default Header

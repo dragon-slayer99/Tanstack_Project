@@ -140,3 +140,7 @@ a {
   font-family: var(--font-secondary);
   color: var(--secondary-400);
 }
+
+section {
+  margin: 2rem 0;
+}
