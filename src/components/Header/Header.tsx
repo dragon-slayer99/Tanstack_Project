@@ -1,7 +1,7 @@
 
 
 import { useState } from 'react';
-import { ArrowDownUpIcon, BrainCircuit, Network, Route  } from "lucide-react"
+import { ArrowDownUpIcon, BrainCircuit, Route  } from "lucide-react"
 
 import './Header.css'
 import { Link } from '@tanstack/react-router';

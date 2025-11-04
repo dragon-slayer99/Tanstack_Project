@@ -5,6 +5,7 @@ import { TanStackDevtools } from '@tanstack/react-devtools'
 import Header from '../components/Header/Header'
 
 import appCss from '../styles.css?url'
+import NotFound from '@/components/NotFound/NotFound'
 
 export const Route = createRootRoute({
   head: () => ({
@@ -29,6 +30,7 @@ export const Route = createRootRoute({
   }),
 
   shellComponent: RootDocument,
+  notFoundComponent: () => <> <NotFound /></>,
 })
 
 function RootDocument({ children }: { children: React.ReactNode }) {

@@ -1,12 +1,12 @@
-import styles from './tableCSS.module.css'
-import { Link } from 'lucide-react'
+import { Link } from 'lucide-react';
+import styles from './tableCSS.module.css';
 
 export default function SortingAlgorithmsTable() {
 
     return (
         <section id="bigo-sorting-algorithms-table">
             <div className={styles.container}>
-                <h3 className={styles.title}>Array Sorting Algorithms</h3>
+                <h3 className={styles.title}>Sorting Algorithms</h3>
                 <div className={styles.tableWrapper}>
                     <table >
                         <tbody>
