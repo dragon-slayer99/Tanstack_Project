@@ -3,7 +3,7 @@ import style from './HeroSection.module.css'
 
 function HeroSection() {
   return (
-    <div className={style.container}>
+    <main className={style.container}>
       <h1 className={style.title}>Snippets for <br />every algorithm</h1>
       <p className={style.subtitle}>
         Simplified code examples and implementations of core data structures and
@@ -12,7 +12,7 @@ function HeroSection() {
       <Link to="/Fundamentals" className={style.getstartedbtn}>
         Get Started
       </Link>
-    </div>
+    </main>
   )
 }
 export default HeroSection

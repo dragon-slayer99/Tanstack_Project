@@ -138,7 +138,7 @@ span,
 li,
 a {
   font-family: var(--font-secondary);
-  color: var(--secondary-400);
+  /* color: var(--secondary-400); */
 }
 
 section {

@@ -1,0 +1,83 @@
+.cardcontainer {
+    max-width: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    box-sizing: border-box;
+    border: 2px solid hsla(0, 0%, 100%, 0.151);
+    padding: 18px;
+    border-radius: 15px;
+    width: 90%;
+    height: 100%;
+    margin: auto;
+}
+
+.cardcontainer {
+    position: relative;
+    background-color: #020617;
+    background-image:
+        linear-gradient(to right, rgba(71, 85, 105, 0.15) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(71, 85, 105, 0.15) 1px, transparent 1px),
+        radial-gradient(circle at 50% 60%,
+            rgba(236, 72, 153, 0.15) 0%,
+            rgba(168, 85, 247, 0.1) 25%,
+            rgba(37, 99, 235, 0.05) 50%,
+            transparent 80%);
+    background-size: 80px 80px, 80px 80px, 100% 100%;
+    background-blend-mode: overlay;
+
+    /* nice glow and depth */
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.15);
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+
+.cardcontainer p {
+    color: var(--accent-200);
+    text-wrap: balance;
+}
+
+.cardcontainer h1 {
+    font-size: 1.6rem;
+    word-spacing: 3px;
+    font-weight: 600;
+    line-height: 1.2;
+    margin-bottom: 1rem;
+}
+
+.cardcontainer svg {
+    display: inline-block;
+}
+
+.complexity {
+    background-color: var(--accent-100);
+    color: black;
+    text-align: center;
+    max-width: fit-content;
+    border-radius: 10px;
+    padding: 5px 8px;
+    font-weight: 700;
+    margin-top: 1rem;
+    display: flex;
+    gap: 7px;
+    justify-content: center;
+    align-items: center;
+    transform: translateY(0);
+    filter: none;
+    transition: transform 300ms ease-in-out,
+        filter 300ms ease;
+}
+
+.complexity:hover {
+    transform: translateY(-3px);
+    filter: brightness(120%);
+}
+
+
+
+.complexitybadges {
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
