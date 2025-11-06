@@ -6,6 +6,8 @@ import DataStructureOperationsTable from '@/components/Notations/DataStructureOp
 import SortingAlgorithmsTable from '@/components/Notations/SortingAlgorithmsTable';
 import CardLayout from '@/components/CardLayout/CardLayout';
 
+
+
 export const Route = createFileRoute('/')({ component: App })
 
 function App() {
@@ -16,6 +18,7 @@ function App() {
       <DataStructureOperationsTable></DataStructureOperationsTable>
       <SortingAlgorithmsTable></SortingAlgorithmsTable>
       <CardLayout></CardLayout>
+
     </>
   )
 }

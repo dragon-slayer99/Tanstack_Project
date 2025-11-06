@@ -19,7 +19,7 @@ function CardLayout() {
     },
     {
       title: 'Breadth First Search (BFS)',
-      desc: 'Traverse a graph or tree level by level using a queue (FIFO).',
+      desc: 'Traverse a graph or tree level by level using a queue (First-In First-Out).',
       link: '/fundamentals',
       space: <span>O(V)</span>,
       time: <span>O(V + E)</span>,
@@ -133,6 +133,7 @@ function CardLayout() {
 
   return (
     <section className={styles.cardlayoutwrapper}>
+      <h1 className={styles.title}>Common Algorithms</h1>
       <div className={styles.cardgrid}>
         {algorithms.map((algorithm) => (
           <Card

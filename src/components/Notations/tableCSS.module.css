@@ -1,6 +1,6 @@
 .container {
   padding: 20px;
-  width: 80%;
+  width: 90%;
   margin: auto;
   /* border: 1px solid var(--primary-50); */
   border-radius: 10px;
@@ -14,7 +14,7 @@
 }
 
 .tableWrapper {
-  border: 2px solid var(--accent-100);
+  border: 1px solid var(--accent-100);
   overflow-x: auto;
 }
 
