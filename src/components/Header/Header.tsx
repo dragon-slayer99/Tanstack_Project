@@ -1,6 +1,4 @@
-
-
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowDownUpIcon, BrainCircuit, Route  } from "lucide-react"
 
 import './Header.css'
@@ -8,15 +6,25 @@ import { Link } from '@tanstack/react-router';
 
 function Header() {
   const [toggle, setToggle] = useState(false);
+  const [isMounted, setIsMounted] = useState(false);
+
+  useEffect(() => {
+    setIsMounted(true);
+  }, []);
+
+  if(!isMounted) {
+    return <h1 style={{textAlign: 'center', fontSize: '1.3rem'}}>Loading.....</h1> // this is for handling the hydration problem I have encountered during development
+  }
+
 
   return (
     <header>
       <nav className="navbar">
         <div className="nav-container">
-          <a href="" className="navbar-logo">
+          <a href="#" className="navbar-logo">
             
           </a>
-          <button className= {toggle ? "navbar-toggle active" : "navbar-toggle"} onClick={() => setToggle(!toggle)}>
+          <button type='button' className= {toggle ? "navbar-toggle active" : "navbar-toggle"} onClick={() => setToggle(!toggle)}>
             <span className="bar"></span>
             <span className="bar"></span>
             <span className="bar"></span>

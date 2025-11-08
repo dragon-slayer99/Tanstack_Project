@@ -296,6 +296,178 @@ You can find out everything you need to know on how to use TanStack Store in the
 
 Files prefixed with `demo` can be safely deleted. They are there to provide a starting point for you to play around with the features you've installed.
 
+# Deploying to GitHub Pages
+
+Yes, you can deploy this TanStack app to GitHub Pages! Here's how:
+
+## Prerequisites
+
+1. Make sure your project is pushed to a GitHub repository
+2. Have a GitHub account with Pages enabled
+
+## Configuration
+
+### Option 1: Deploy to Repository Subdirectory (e.g., `username.github.io/repository-name`)
+
+If your repository name is not `username.github.io`, you'll need to configure the base path:
+
+1. **Update `vite.config.ts`** to include the base path (replace `your-repo-name` with your actual repository name):
+
+```ts
+import { defineConfig } from 'vite'
+import { tanstackStart } from '@tanstack/react-start/plugin/vite'
+import viteReact from '@vitejs/plugin-react'
+import viteTsConfigPaths from 'vite-tsconfig-paths'
+import tailwindcss from '@tailwindcss/vite'
+
+const config = defineConfig({
+  base: '/your-repo-name/', // Replace with your repository name
+  plugins: [
+    viteTsConfigPaths({
+      projects: ['./tsconfig.json'],
+    }),
+    tailwindcss(),
+    tanstackStart(),
+    viteReact(),
+  ],
+})
+
+export default config
+```
+
+2. **Update `src/router.tsx`** to include the base path in the router configuration:
+
+```tsx
+import { createRouter } from '@tanstack/react-router'
+import { routeTree } from './routeTree.gen'
+
+export const getRouter = () => {
+  const router = createRouter({
+    routeTree,
+    basepath: '/your-repo-name', // Replace with your repository name
+    scrollRestoration: true,
+    defaultPreloadStaleTime: 0,
+  })
+
+  return router
+}
+```
+
+### Option 2: Deploy to Root Domain (e.g., `username.github.io`)
+
+If your repository is named `username.github.io`, you can skip the base path configuration and deploy directly.
+
+## Deployment Methods
+
+### Method 1: Using GitHub Actions (Recommended)
+
+1. **Create `.github/workflows/deploy.yml`**:
+
+```yaml
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+      
+      - name: Install dependencies
+        run: npm ci
+      
+      - name: Build
+        run: npm run build
+      
+      - name: Setup Pages
+        uses: actions/configure-pages@v4
+      
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: './.output/public'
+
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
+```
+
+2. **Enable GitHub Pages in your repository**:
+   - Go to your repository Settings
+   - Navigate to Pages
+   - Under "Source", select "GitHub Actions"
+
+### Method 2: Using gh-pages package
+
+1. **Install gh-pages**:
+
+```bash
+npm install --save-dev gh-pages
+```
+
+2. **Add deployment scripts to `package.json`**:
+
+```json
+{
+  "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d .output/public"
+  }
+}
+```
+
+3. **Deploy**:
+
+```bash
+npm run deploy
+```
+
+4. **Configure GitHub Pages**:
+   - Go to your repository Settings
+   - Navigate to Pages
+   - Under "Source", select the `gh-pages` branch and `/ (root)` folder
+
+## Important Notes
+
+- Make sure to replace `your-repo-name` with your actual repository name in the configuration files
+- After deployment, your site will be available at `https://username.github.io/repository-name/` (or `https://username.github.io/` if using a user/organization page)
+- The build output is typically in `.output/public` for TanStack Start
+- Client-side routing will work, but you may need a `404.html` file that redirects to `index.html` for direct URL access
+
+## Troubleshooting
+
+- **Routes not working on refresh**: GitHub Pages doesn't support server-side routing. Make sure all routes are handled client-side
+- **Assets not loading**: Verify the `base` path in `vite.config.ts` matches your repository name
+- **Build fails**: Ensure all dependencies are listed in `package.json` and `npm ci` completes successfully
+
 # Learn More
 
 You can learn more about all of the offerings from TanStack in the [TanStack documentation](https://tanstack.com).
