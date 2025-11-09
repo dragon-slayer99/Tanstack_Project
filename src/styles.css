@@ -123,6 +123,11 @@ body {
   font-style: normal;
 }
 
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 30px;
+}
+
 h1,
 h2,
 h3 {

@@ -62,14 +62,14 @@ function CardLayout() {
     {
       title: 'Sliding Window Technique',
       desc: 'Use a moving window over an array or string to find optimal subranges like longest substring or max sum.',
-      link: '/fundamentals',
+      link: '/fundamentals/#sliding-window',
       space: <span>O(1)</span>,
       time: <span>O(n)</span>,
     },
     {
       title: 'Two Pointer Technique',
       desc: 'Use two pointers to process an array or string from both ends for problems like pairs or substrings.',
-      link: '/fundamentals/two-pointer',
+      link: '/fundamentals/#two-pointer',
       space: <span>O(1)</span>,
       time: <span>O(n)</span>,
     },

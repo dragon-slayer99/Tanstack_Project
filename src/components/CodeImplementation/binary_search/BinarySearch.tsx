@@ -1,24 +1,24 @@
 
 import CodeTab from '@/components/CodeTab/CodeTab'
 
-import twopointersoneinputPy from '@/components/code/python/array/sliding_window.py?raw'
-import twopointersoneinputJava from '@/components/code/java/array/sliding_window.java?raw'
-import twopointersoneinputJs from '@/components/code/javascript/array/sliding_window.js?raw'
-import twopointersoneinputCpp from '@/components/code/cpp/array/sliding_window.cpp?raw'
+import binarysearchPy from '@/components/code/python/binary_search/binary_search.py?raw'
+import binarysearchJava from '@/components/code/java/binary_search/binary_search.java?raw'
+import binarysearchJs from '@/components/code/javascript/binary_search/binary_search.js?raw'
+import binarysearchCpp from '@/components/code/cpp/binary_search/binary_search.cpp?raw'
 
 
-function TwoPointersOneInput() {
+function BinarySearch() {
   return (
     <div>
       <CodeTab
-      ID={'two-pointers-one-input'}
-        pythonCode={twopointersoneinputPy}
-        javaCode={twopointersoneinputJava}
-        javascriptCode={twopointersoneinputJs}
-        cppCode={twopointersoneinputCpp}
-        algorithmName={"Two Pointers (One input)"}
+      ID={'binary-search'}
+        pythonCode={binarysearchPy}
+        javaCode={binarysearchJava}
+        javascriptCode={binarysearchJs}
+        cppCode={binarysearchCpp}
+        algorithmName={"Binary Search"}
       />
     </div>
   )
 }
-export default TwoPointersOneInput
+export default BinarySearch

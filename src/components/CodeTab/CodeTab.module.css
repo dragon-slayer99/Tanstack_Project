@@ -60,6 +60,15 @@
         border-radius: 12px;
     }
 
+    .tabs input:not(:checked) + label {
+        background-color: transparent;
+        transition: all 0.3s ease-in-out;
+    }
+
+    .tabs input:not(:checked) + label:hover{
+        background-color: rgba(255, 255, 255, 0.196);
+    }
+
     .tabs label svg {
         width: 35px;
         fill: white;
