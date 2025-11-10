@@ -42,6 +42,8 @@ import Graph from '@/components/CodeImplementation/data_structures/Graph'
 import HashMap from '@/components/CodeImplementation/data_structures/HashMap'
 import LinkedList from '@/components/CodeImplementation/data_structures/LinkedList'
 import Trie from '@/components/CodeImplementation/data_structures/Trie'
+import Stack from '@/components/CodeImplementation/data_structures/Stack'
+import Queue from '@/components/CodeImplementation/data_structures/Queue'
 import UnionFind from '@/components/CodeImplementation/data_structures/UnionFind'
 import UnionFindOptimized from '@/components/CodeImplementation/data_structures/UnionFindOptimized'
 
@@ -96,7 +98,8 @@ import Kruskal from '@/components/CodeImplementation/graph/Kruskal'
 
 import MonotonicDecreasing from '@/components/CodeImplementation/stack/MonotonicDecreasing'
 import MonotonicIncreasing from '@/components/CodeImplementation/stack/MonotonicIncreasing'
-MonotonicIncreasing
+
+
 
 
 
@@ -106,7 +109,7 @@ export const Route = createFileRoute('/Fundamentals')({
 
 function RouteComponent() {
   return (
-    <>
+    <section>
       <PrefixSum />
       <StringBuilding />
       <TwoPointersOneInput/>
@@ -143,6 +146,8 @@ function RouteComponent() {
       <Graph/>
       <HashMap/>
       <LinkedList/>
+      <Stack/>
+      <Queue/>
       <Trie/>
       <UnionFind/>
       <UnionFindOptimized/>
@@ -191,6 +196,6 @@ function RouteComponent() {
       <MonotonicIncreasing/>
       <MonotonicDecreasing/>
 
-    </>
+    </section>
   )
 }

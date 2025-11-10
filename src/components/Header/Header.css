@@ -5,7 +5,8 @@
   height: 75px;
   width: 100%;
   background: #020617;
-  position: sticky;
+  border: 1px solid rgba(255, 255, 255, 0.152);
+  position: fixed;
   top: 0;
   z-index: 9999;
 }

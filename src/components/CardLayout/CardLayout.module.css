@@ -7,11 +7,13 @@
   color: var(--text-400);
 }
 
+
+
 .cardgrid {
     display: grid;
     width: 90%;
     margin: auto;
-    gap: 1rem 1rem;
+    gap: 1.2rem 1.2rem;
     grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     justify-content: center;
 }

@@ -9,30 +9,30 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
-import { Route as SortingRouteImport } from './routes/Sorting'
+import { Route as PatternsRouteImport } from './routes/patterns'
+import { Route as CoreRouteImport } from './routes/core'
+import { Route as AdvanceRouteImport } from './routes/advance'
 import { Route as FundamentalsRouteImport } from './routes/Fundamentals'
-import { Route as AlgorithmsRouteImport } from './routes/Algorithms'
-import { Route as AdvanceRouteImport } from './routes/Advance'
 import { Route as IndexRouteImport } from './routes/index'
 
-const SortingRoute = SortingRouteImport.update({
-  id: '/Sorting',
-  path: '/Sorting',
+const PatternsRoute = PatternsRouteImport.update({
+  id: '/patterns',
+  path: '/patterns',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CoreRoute = CoreRouteImport.update({
+  id: '/core',
+  path: '/core',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdvanceRoute = AdvanceRouteImport.update({
+  id: '/advance',
+  path: '/advance',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FundamentalsRoute = FundamentalsRouteImport.update({
   id: '/Fundamentals',
   path: '/Fundamentals',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AlgorithmsRoute = AlgorithmsRouteImport.update({
-  id: '/Algorithms',
-  path: '/Algorithms',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const AdvanceRoute = AdvanceRouteImport.update({
-  id: '/Advance',
-  path: '/Advance',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -43,55 +43,63 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
-  '/Advance': typeof AdvanceRoute
-  '/Algorithms': typeof AlgorithmsRoute
   '/Fundamentals': typeof FundamentalsRoute
-  '/Sorting': typeof SortingRoute
+  '/advance': typeof AdvanceRoute
+  '/core': typeof CoreRoute
+  '/patterns': typeof PatternsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
-  '/Advance': typeof AdvanceRoute
-  '/Algorithms': typeof AlgorithmsRoute
   '/Fundamentals': typeof FundamentalsRoute
-  '/Sorting': typeof SortingRoute
+  '/advance': typeof AdvanceRoute
+  '/core': typeof CoreRoute
+  '/patterns': typeof PatternsRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
-  '/Advance': typeof AdvanceRoute
-  '/Algorithms': typeof AlgorithmsRoute
   '/Fundamentals': typeof FundamentalsRoute
-  '/Sorting': typeof SortingRoute
+  '/advance': typeof AdvanceRoute
+  '/core': typeof CoreRoute
+  '/patterns': typeof PatternsRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/Advance' | '/Algorithms' | '/Fundamentals' | '/Sorting'
+  fullPaths: '/' | '/Fundamentals' | '/advance' | '/core' | '/patterns'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/Advance' | '/Algorithms' | '/Fundamentals' | '/Sorting'
-  id:
-    | '__root__'
-    | '/'
-    | '/Advance'
-    | '/Algorithms'
-    | '/Fundamentals'
-    | '/Sorting'
+  to: '/' | '/Fundamentals' | '/advance' | '/core' | '/patterns'
+  id: '__root__' | '/' | '/Fundamentals' | '/advance' | '/core' | '/patterns'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
-  AdvanceRoute: typeof AdvanceRoute
-  AlgorithmsRoute: typeof AlgorithmsRoute
   FundamentalsRoute: typeof FundamentalsRoute
-  SortingRoute: typeof SortingRoute
+  AdvanceRoute: typeof AdvanceRoute
+  CoreRoute: typeof CoreRoute
+  PatternsRoute: typeof PatternsRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
-    '/Sorting': {
-      id: '/Sorting'
-      path: '/Sorting'
-      fullPath: '/Sorting'
-      preLoaderRoute: typeof SortingRouteImport
+    '/patterns': {
+      id: '/patterns'
+      path: '/patterns'
+      fullPath: '/patterns'
+      preLoaderRoute: typeof PatternsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/core': {
+      id: '/core'
+      path: '/core'
+      fullPath: '/core'
+      preLoaderRoute: typeof CoreRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/advance': {
+      id: '/advance'
+      path: '/advance'
+      fullPath: '/advance'
+      preLoaderRoute: typeof AdvanceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/Fundamentals': {
@@ -99,20 +107,6 @@ declare module '@tanstack/react-router' {
       path: '/Fundamentals'
       fullPath: '/Fundamentals'
       preLoaderRoute: typeof FundamentalsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/Algorithms': {
-      id: '/Algorithms'
-      path: '/Algorithms'
-      fullPath: '/Algorithms'
-      preLoaderRoute: typeof AlgorithmsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/Advance': {
-      id: '/Advance'
-      path: '/Advance'
-      fullPath: '/Advance'
-      preLoaderRoute: typeof AdvanceRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -127,10 +121,10 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
-  AdvanceRoute: AdvanceRoute,
-  AlgorithmsRoute: AlgorithmsRoute,
   FundamentalsRoute: FundamentalsRoute,
-  SortingRoute: SortingRoute,
+  AdvanceRoute: AdvanceRoute,
+  CoreRoute: CoreRoute,
+  PatternsRoute: PatternsRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

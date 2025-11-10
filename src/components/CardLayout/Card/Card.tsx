@@ -6,7 +6,7 @@ function Card({ title, desc, link, space, time }) {
     <div className={styles.cardcontainer}>
       <Link to={link}>
         {' '}
-        <h1>{title}</h1>
+        <h1 className={styles.cardtitle}>{title}</h1>
       </Link>
 
       <p>

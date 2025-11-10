@@ -4,6 +4,9 @@ import { TanStackDevtools } from '@tanstack/react-devtools'
 
 import { useEffect, useState } from 'react'
 import Header from '../components/Header/Header'
+
+import DupHeader from '@/components/Header/DupHeader/DupHeader'
+
 import appCss from '../styles.css?url'
 import Loader from '@/components/Loading/Loader'
 import NotFound from '@/components/NotFound/NotFound'
@@ -57,11 +60,11 @@ function RootDocument({ children }: { children: React.ReactNode }) {
         {isLoading && <Loader />}
         {!isLoading && (
           <>
-            <Header />
+            <DupHeader />
             {children}
           </>
         )}
-        <TanStackDevtools
+        {/* <TanStackDevtools
           config={{
             position: 'bottom-right',
           }}
@@ -71,7 +74,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
               render: <TanStackRouterDevtoolsPanel />,
             },
           ]}
-        />
+        /> */}
         <Scripts />
       </body>
     </html>

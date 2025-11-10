@@ -1,0 +1,92 @@
+import { Link } from '@tanstack/react-router'
+
+import { useState } from 'react'
+import styles from './DupHeader.module.css'
+import { links } from '../../links'
+
+function DupHeader() {
+  const [search, setSearch] = useState('')
+  console.log(search)
+  return (
+    <header className={styles.nav}>
+      <div className={styles.navinner}>
+        <a href="index.html" className={styles.brand}>
+          <span>HTML</span>
+        </a>
+
+        {/* Hamburger menu */}
+
+        <input type="checkbox" className={styles.menutoggle} id="menu-toggle" />
+        <label htmlFor="menu-toggle" className={styles.hamburger}>
+          <span></span>
+        </label>
+
+        <ul className={styles.menu}>
+          <li>
+            <Link to="/core" className={styles.menulinks}>
+              Core
+            </Link>
+          </li>
+          <li>
+            <Link to="/patterns" className={styles.menulinks}>
+              Patterns
+            </Link>
+          </li>
+          <li>
+            <Link to="/advance" className={styles.menulinks}>
+              Advance
+            </Link>
+          </li>
+          {/* <li><a href="#" className={styles.menulinks}>Contact</a></li> */}
+
+          <div className={styles.search}>
+            <input
+              type="search"
+              value={search}
+              onChange={(e) => setSearch(e.target.value)}
+              placeholder="Search..."
+              required
+            />
+            <button type="button">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
+                <g
+                  id="SVGRepo_tracerCarrier"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                ></g>
+                <g id="SVGRepo_iconCarrier">
+                  <path
+                    d="M14.9536 14.9458L21 21M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z"
+                    stroke="white"
+                    strokeWidth="2"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  ></path>
+                </g>
+              </svg>
+            </button>
+            <span className={styles.searchcontainer}>
+              {links
+                .filter((item) => {
+                  return search === ''
+                    ? false
+                    : item.name.toLowerCase().includes(search.toLowerCase())
+                })
+                .map((item) => (
+                  <a key={item.id} href={`${item.link}`} className={styles.searchcontent}>
+                    {item.name}
+                  </a>
+                ))}
+            </span>
+          </div>
+        </ul>
+      </div>
+    </header>
+  )
+}
+export default DupHeader

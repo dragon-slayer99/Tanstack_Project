@@ -1,6 +1,4 @@
 .cardcontainer {
-    /* max-width: 350px;
-    min-height: 200px; */
     display: flex;
     flex-direction: column;
     justify-content: space-between;
@@ -34,6 +32,17 @@
 .cardcontainer:hover {
     box-shadow: 0 0 30px rgba(236, 72, 153, 0.25);
     transform: scale(1.03);
+}
+
+.cardcontainer a{
+    text-decoration: none;
+    color: transparent;
+    transition: text-decoration 0.3s ease-in-out, color 0.3s ease;
+}
+
+.cardcontainer a:hover {
+    text-decoration: underline;
+    color: var(--primary-400);
 }
 
 
@@ -81,6 +90,17 @@
     /** Works on main-axis (Horizantal)*/
     align-items: center;
 }
+
+/* Medium devices (tablets, small laptops) */
+@media (min-width: 450px) and (max-width: 719px) {
+    .complexity {
+        width: 50%;
+    }
+
+}
+
+
+
 
 
 

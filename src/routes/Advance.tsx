@@ -1,20 +1,9 @@
 import { createFileRoute } from '@tanstack/react-router'
 
-export const Route = createFileRoute('/Advance')({
+export const Route = createFileRoute('/advance')({
   component: RouteComponent,
 })
 
 function RouteComponent() {
-  return (
-    <h1
-      style={{
-        fontSize: '3rem',
-        color: 'var(--primary-500)',
-        fontWeight: '900',
-        textAlign: 'center',
-      }}
-    >
-      We are inside Advance page!!
-    </h1>
-  )
+  return <h1 style={{color: 'red', fontSize: '3rem', textAlign: 'center'}}>Hello "/advance"!</h1>
 }

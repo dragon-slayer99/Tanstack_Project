@@ -11,7 +11,7 @@ function HashMap() {
   return (
     <div>
       <CodeTab
-      ID={'hashmap'}
+      ID={'hash-map'}
         pythonCode={hashmapPy}
         javaCode={hashmapJava}
         javascriptCode={hashmapJs}

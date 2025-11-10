@@ -30,17 +30,14 @@ function Header() {
             <span className="bar"></span>
           </button>
           <ul className={toggle ? "navbar-menu active" : "navbar-menu"}>
-            {/* <li>
-              <Link to="/Fundamentals"><Network/>Fundamentals</Link>
-            </li> */}
             <li>
-              <Link to="/Sorting"><ArrowDownUpIcon/>Sorting</Link>
+              <Link to="/core"><ArrowDownUpIcon/>Core</Link>
             </li>
             <li>
-              <Link to='/Algorithms'><Route/>Algorithms</Link>
+              <Link to='/patterns'><Route/>Patterns</Link>
             </li>
             <li>
-              <Link to='/Advance'><BrainCircuit/>Advance</Link>
+              <Link to='/advance'><BrainCircuit/>Advance</Link>
             </li>
           </ul>
         </div>
