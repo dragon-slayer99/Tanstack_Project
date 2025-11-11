@@ -1,12 +1,12 @@
     .tabwrapper {
         margin: 50px auto;
     }
-    
+
     .title {
         font-size: clamp(1.45rem, 4vw + 1rem, 3rem);
         margin-bottom: 0.8rem;
         text-align: center;
-        color: var(--text-400);
+        color: var(--primary-200);
     }
 
     .tabcontainer {
@@ -60,9 +60,9 @@
         border-radius: 12px;
     }
 
-    .tabs input:not(:checked) + label svg{
+    .tabs input:not(:checked) + label svg {
         width: 30px;
-        transition: all 0.4s ease-in-out;
+        transition: all 0.3s ease-in-out;
     }
 
 
@@ -70,6 +70,10 @@
         width: 35px;
         fill: white;
         transition: fill 0.4s ease-in-out;
+    }
+
+    .tabs input:not(:checked) + label:hover svg {
+        width: 35px;
     }
 
 
@@ -123,6 +127,10 @@
         }
 
         .tabs label svg {
+            width: 30px;
+        }
+
+        .tabs input:not(:checked) + label svg {
             width: 25px;
         }
 
@@ -153,5 +161,8 @@
             width: 35px;
         }
 
-    }
+        .tabs input:not(:checked) + label svg {
+            width: 30px;
+        }
 
+    }

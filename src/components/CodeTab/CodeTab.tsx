@@ -43,7 +43,7 @@ function CodeTab({
 
   return (
     <div className={styles.tabwrapper} id={ID}>
-      <h1 className={styles.title}>{algorithmName}</h1>
+      <h1 className={`${styles.title}`}>{algorithmName}</h1>
       <div className={styles.tabcontainer}>
         <div
           className={styles.tabs}

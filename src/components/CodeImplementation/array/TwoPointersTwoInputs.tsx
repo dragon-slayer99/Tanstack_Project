@@ -11,7 +11,7 @@ function TwoPointersTwoInputs() {
   return (
     <div>
       <CodeTab
-      ID={'two-pointers-two-input'}
+      ID={'two-pointers-two-inputs'}
         pythonCode={twopointerstwoinputsPy}
         javaCode={twopointerstwoinputsJava}
         javascriptCode={twopointerstwoinputsJs}

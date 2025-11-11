@@ -3,7 +3,7 @@ import styles from './Card.module.css'
 
 function Card({ title, desc, link, space, time }) {
   return (
-    <div className={styles.cardcontainer}>
+    <div className={`${styles.cardcontainer} ${styles.fadeUp}`}>
       <Link to={link}>
         {' '}
         <h1 className={styles.cardtitle}>{title}</h1>

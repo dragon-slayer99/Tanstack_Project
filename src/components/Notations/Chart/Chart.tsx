@@ -11,7 +11,7 @@ export default function Chart() {
     }
 
     return (
-        <section id="bigo-chart">
+        <section id="bigo-chart" className={style.sectionwrapper}>
             <h3 className={style.title}>Big-O Complexity Chart</h3>
             <div className={style.container}>
                 <svg id="chart" viewBox="0 0 800 500">

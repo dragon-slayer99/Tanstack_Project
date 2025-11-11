@@ -1,9 +1,11 @@
 import { createFileRoute } from '@tanstack/react-router'
 
+import PatternRoute from '@/components/RoutesImplementation/PatternRoute'
+
 export const Route = createFileRoute('/patterns')({
   component: RouteComponent,
 })
 
 function RouteComponent() {
-  return <h1 style={{color: 'red', fontSize: '3rem', textAlign: 'center'}}>Hello "/patterns"!</h1>
+  return <PatternRoute />
 }

@@ -1,12 +1,22 @@
 import { Link } from '@tanstack/react-router'
 
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import styles from './DupHeader.module.css'
 import { links } from '../../links'
 
 function DupHeader() {
   const [search, setSearch] = useState('')
-  console.log(search)
+  const [showResults, setShowResults] = useState(false)
+  const [mouseState, setMouseState] = useState(false)
+
+  const handleFocus = () => {
+    setShowResults(true)
+  }
+
+  const handleBlur = () => {
+    setShowResults(false)
+  }
+
   return (
     <header className={styles.nav}>
       <div className={styles.navinner}>
@@ -44,7 +54,9 @@ function DupHeader() {
               type="search"
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              placeholder="Search..."
+              placeholder="Global Search..."
+              onFocus={handleFocus}
+              onBlur={handleBlur}
               required
             />
             <button type="button">
@@ -70,18 +82,38 @@ function DupHeader() {
                 </g>
               </svg>
             </button>
-            <span className={styles.searchcontainer}>
-              {links
-                .filter((item) => {
+            <span
+              className={styles.searchcontainer}
+              onMouseEnter={() => setMouseState(true)}
+              onMouseLeave={() => setMouseState(false)}
+              style={{
+                display:
+                  (search !== '' && showResults) || mouseState
+                    ? 'flex'
+                    : 'none',
+              }}
+            >
+              {(() => {
+                const filteredLinks = links.filter((item) => {
                   return search === ''
                     ? false
                     : item.name.toLowerCase().includes(search.toLowerCase())
                 })
-                .map((item) => (
-                  <a key={item.id} href={`${item.link}`} className={styles.searchcontent}>
+
+                if (filteredLinks.length === 0 && search !== '') {
+                  return <div className={styles.noresult}>No results found</div>
+                }
+
+                return filteredLinks.map((item) => (
+                  <a
+                    key={item.id}
+                    href={`${item.link}`}
+                    className={styles.searchcontent}
+                  >
                     {item.name}
                   </a>
-                ))}
+                ))
+              })()}
             </span>
           </div>
         </ul>
