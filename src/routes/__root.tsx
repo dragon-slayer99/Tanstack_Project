@@ -3,7 +3,7 @@ import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
 import { useEffect, useState } from 'react'
 
 import appCss from '../styles.css?url'
-import DupHeader from '@/components/Header/DupHeader/DupHeader'
+import DupHeader from '@/components/Header/Header'
 
 import Loader from '@/components/Loading/Loader'
 import NotFound from '@/components/NotFound/NotFound'
@@ -36,7 +36,7 @@ export const Route = createRootRoute({
 })
 
 function RootDocument({ children }: { children: React.ReactNode }) {
-    const [isLoading, setIsLoading] = useState(true)
+  const [isLoading, setIsLoading] = useState(true)
 
   useEffect(() => {
     const handleReady = () => setTimeout(() => setIsLoading(false), 1000)
@@ -60,8 +60,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           <>
             <DupHeader />
             {children}
-            <Footer/>
-            
+            <Footer />
           </>
         )}
         <Scripts />
