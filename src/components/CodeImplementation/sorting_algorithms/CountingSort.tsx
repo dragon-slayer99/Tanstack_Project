@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import countingSortPy from '@/components/code/python/sorting_algorithms/counting_sort.py?raw'
 import countingSortJava from '@/components/code/java/sorting_algorithms/counting_sort.java?raw'
@@ -14,10 +14,9 @@ function CountingSort() {
         javaCode={countingSortJava}
         javascriptCode={countingSortJs}
         cppCode={countingSortCpp}
-        algorithmName={"Counting Sort"}
+        algorithmName={'Counting Sort'}
       />
     </div>
   )
 }
 export default CountingSort
-

@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import bubbleSortPy from '@/components/code/python/sorting_algorithms/bubble_sort.py?raw'
 import bubbleSortJava from '@/components/code/java/sorting_algorithms/bubble_sort.java?raw'
@@ -14,10 +14,9 @@ function BubbleSort() {
         javaCode={bubbleSortJava}
         javascriptCode={bubbleSortJs}
         cppCode={bubbleSortCpp}
-        algorithmName={"Bubble Sort"}
+        algorithmName={'Bubble Sort'}
       />
     </div>
   )
 }
 export default BubbleSort
-

@@ -1,10 +1,8 @@
 import { useState } from 'react'
 
-import Loader from '../Loading/Loader'
-
+import CodeBlock from '../CodeBlock/CodeBlock'
 import styles from './CodeTab.module.css'
 
-import CodeBlock from './CodeBlock/CodeBlock'
 
 import { cppIcon, javaIcon, javascriptIcon, pythonIcon } from '@/Icons'
 

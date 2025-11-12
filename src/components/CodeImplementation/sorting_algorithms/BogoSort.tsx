@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import bogoSortPy from '@/components/code/python/sorting_algorithms/bogo_sort.py?raw'
 import bogoSortJava from '@/components/code/java/sorting_algorithms/bogo_sort.java?raw'
@@ -14,10 +14,9 @@ function BogoSort() {
         javaCode={bogoSortJava}
         javascriptCode={bogoSortJs}
         cppCode={bogoSortCpp}
-        algorithmName={"Bogo Sort"}
+        algorithmName={'Bogo Sort'}
       />
     </div>
   )
 }
 export default BogoSort
-

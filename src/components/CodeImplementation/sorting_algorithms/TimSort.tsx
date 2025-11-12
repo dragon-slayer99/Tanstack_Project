@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import timSortPy from '@/components/code/python/sorting_algorithms/tim_sort.py?raw'
 import timSortJava from '@/components/code/java/sorting_algorithms/tim_sort.java?raw'
@@ -14,10 +14,9 @@ function TimSort() {
         javaCode={timSortJava}
         javascriptCode={timSortJs}
         cppCode={timSortCpp}
-        algorithmName={"Tim Sort"}
+        algorithmName={'Tim Sort'}
       />
     </div>
   )
 }
 export default TimSort
-

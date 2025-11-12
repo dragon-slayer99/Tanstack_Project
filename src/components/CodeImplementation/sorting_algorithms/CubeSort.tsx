@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import cubeSortPy from '@/components/code/python/sorting_algorithms/cube_sort.py?raw'
 import cubeSortJava from '@/components/code/java/sorting_algorithms/cube_sort.java?raw'
@@ -14,10 +14,9 @@ function CubeSort() {
         javaCode={cubeSortJava}
         javascriptCode={cubeSortJs}
         cppCode={cubeSortCpp}
-        algorithmName={"Cube Sort"}
+        algorithmName={'Cube Sort'}
       />
     </div>
   )
 }
 export default CubeSort
-

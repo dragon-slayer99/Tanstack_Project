@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import selectionSortPy from '@/components/code/python/sorting_algorithms/selection_sort.py?raw'
 import selectionSortJava from '@/components/code/java/sorting_algorithms/selection_sort.java?raw'
@@ -14,10 +14,9 @@ function SelectionSort() {
         javaCode={selectionSortJava}
         javascriptCode={selectionSortJs}
         cppCode={selectionSortCpp}
-        algorithmName={"Selection Sort"}
+        algorithmName={'Selection Sort'}
       />
     </div>
   )
 }
 export default SelectionSort
-

@@ -1,5 +1,5 @@
 import styles from './CardLayout.module.css'
-import Card from './Card/Card'
+import Card from '../Card/Card'
 
 function CardLayout() {
   const algorithms = [

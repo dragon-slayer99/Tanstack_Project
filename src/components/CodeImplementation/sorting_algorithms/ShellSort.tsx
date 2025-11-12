@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import shellSortPy from '@/components/code/python/sorting_algorithms/shell_sort.py?raw'
 import shellSortJava from '@/components/code/java/sorting_algorithms/shell_sort.java?raw'
@@ -14,10 +14,9 @@ function ShellSort() {
         javaCode={shellSortJava}
         javascriptCode={shellSortJs}
         cppCode={shellSortCpp}
-        algorithmName={"Shell Sort"}
+        algorithmName={'Shell Sort'}
       />
     </div>
   )
 }
 export default ShellSort
-

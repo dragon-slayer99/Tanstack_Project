@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import heapSortPy from '@/components/code/python/sorting_algorithms/heap_sort.py?raw'
 import heapSortJava from '@/components/code/java/sorting_algorithms/heap_sort.java?raw'
@@ -14,10 +14,9 @@ function HeapSort() {
         javaCode={heapSortJava}
         javascriptCode={heapSortJs}
         cppCode={heapSortCpp}
-        algorithmName={"Heap Sort"}
+        algorithmName={'Heap Sort'}
       />
     </div>
   )
 }
 export default HeapSort
-

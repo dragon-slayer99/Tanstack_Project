@@ -10,10 +10,7 @@ import CountSetBits from "../CodeImplementation/bit_manipulation/CountSetBits"
 import DividePowerOfTwo from "../CodeImplementation/bit_manipulation/DividePowerOfTwo"
 import GetRightmostBit from "../CodeImplementation/bit_manipulation/GetRightmostBit"
 import MultiplyPowerOfTwo from "../CodeImplementation/bit_manipulation/MultiplyPowerOfTwo"
-import SetKthBit from "../CodeImplementation/bit_manipulation/SetKthBit"
-import SwapVariables from "../CodeImplementation/bit_manipulation/SwapVariables"
-import TestKthBit from "../CodeImplementation/bit_manipulation/TestKthBit"
-import ToggleKthBit from "../CodeImplementation/bit_manipulation/ToggleKthBit"
+
 
 import BellmanFord from "../CodeImplementation/graph/BellmanFord"
 import BfsGraph from "../CodeImplementation/graph/BfsGraph"
@@ -51,10 +48,7 @@ function AdvanceRoute() {
       <DividePowerOfTwo />
       <GetRightmostBit />
       <MultiplyPowerOfTwo />
-      <SetKthBit />
-      <SwapVariables />
-      <TestKthBit />
-      <ToggleKthBit />
+
 
       <BellmanFord />
       <BfsGraph />

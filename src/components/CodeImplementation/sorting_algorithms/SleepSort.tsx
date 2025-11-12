@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import sleepSortPy from '@/components/code/python/sorting_algorithms/sleep_sort.py?raw'
 import sleepSortJava from '@/components/code/java/sorting_algorithms/sleep_sort.java?raw'
@@ -14,10 +14,9 @@ function SleepSort() {
         javaCode={sleepSortJava}
         javascriptCode={sleepSortJs}
         cppCode={sleepSortCpp}
-        algorithmName={"Sleep Sort"}
+        algorithmName={'Sleep Sort'}
       />
     </div>
   )
 }
 export default SleepSort
-

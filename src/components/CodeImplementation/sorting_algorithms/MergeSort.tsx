@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import mergeSortPy from '@/components/code/python/sorting_algorithms/merge_sort.py?raw'
 import mergeSortJava from '@/components/code/java/sorting_algorithms/merge_sort.java?raw'
@@ -14,10 +14,9 @@ function MergeSort() {
         javaCode={mergeSortJava}
         javascriptCode={mergeSortJs}
         cppCode={mergeSortCpp}
-        algorithmName={"Merge Sort"}
+        algorithmName={'Merge Sort'}
       />
     </div>
   )
 }
 export default MergeSort
-

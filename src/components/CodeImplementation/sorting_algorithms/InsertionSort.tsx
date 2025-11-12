@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import insertionSortPy from '@/components/code/python/sorting_algorithms/insertion_sort.py?raw'
 import insertionSortJava from '@/components/code/java/sorting_algorithms/insertion_sort.java?raw'
@@ -14,10 +14,9 @@ function InsertionSort() {
         javaCode={insertionSortJava}
         javascriptCode={insertionSortJs}
         cppCode={insertionSortCpp}
-        algorithmName={"Insertion Sort"}
+        algorithmName={'Insertion Sort'}
       />
     </div>
   )
 }
 export default InsertionSort
-

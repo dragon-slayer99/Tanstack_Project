@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import bucketSortPy from '@/components/code/python/sorting_algorithms/bucket_sort.py?raw'
 import bucketSortJava from '@/components/code/java/sorting_algorithms/bucket_sort.java?raw'
@@ -14,10 +14,9 @@ function BucketSort() {
         javaCode={bucketSortJava}
         javascriptCode={bucketSortJs}
         cppCode={bucketSortCpp}
-        algorithmName={"Bucket Sort"}
+        algorithmName={'Bucket Sort'}
       />
     </div>
   )
 }
 export default BucketSort
-

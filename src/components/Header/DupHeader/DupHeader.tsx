@@ -1,8 +1,8 @@
 import { Link } from '@tanstack/react-router'
 
-import { useEffect, useState } from 'react'
-import styles from './DupHeader.module.css'
+import { useState } from 'react'
 import { links } from '../../links'
+import styles from './DupHeader.module.css'
 
 function DupHeader() {
   const [search, setSearch] = useState('')
@@ -20,8 +20,19 @@ function DupHeader() {
   return (
     <header className={styles.nav}>
       <div className={styles.navinner}>
-        <a href="index.html" className={styles.brand}>
-          <span>HTML</span>
+        <a href="/" className={styles.brand}>
+          <span style={{fontSize: '2rem'}}>
+            <span
+              style={{
+                color: 'var(--secondary-200)',
+                fontWeight: '900',
+                fontFamily: 'var(--font-primary)',
+              }}
+            >
+              Algo
+            </span>
+            <span style={{ color: 'var(--primary-400)' }}>Sphere</span>
+          </span>
         </a>
 
         {/* Hamburger menu */}

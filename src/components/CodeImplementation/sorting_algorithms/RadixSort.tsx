@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import radixSortPy from '@/components/code/python/sorting_algorithms/radix_sort.py?raw'
 import radixSortJava from '@/components/code/java/sorting_algorithms/radix_sort.java?raw'
@@ -14,10 +14,9 @@ function RadixSort() {
         javaCode={radixSortJava}
         javascriptCode={radixSortJs}
         cppCode={radixSortCpp}
-        algorithmName={"Radix Sort"}
+        algorithmName={'Radix Sort'}
       />
     </div>
   )
 }
 export default RadixSort
-

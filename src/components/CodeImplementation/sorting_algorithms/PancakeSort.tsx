@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import pancakeSortPy from '@/components/code/python/sorting_algorithms/pancake_sort.py?raw'
 import pancakeSortJava from '@/components/code/java/sorting_algorithms/pancake_sort.java?raw'
@@ -14,10 +14,9 @@ function PancakeSort() {
         javaCode={pancakeSortJava}
         javascriptCode={pancakeSortJs}
         cppCode={pancakeSortCpp}
-        algorithmName={"Pancake Sort"}
+        algorithmName={'Pancake Sort'}
       />
     </div>
   )
 }
 export default PancakeSort
-

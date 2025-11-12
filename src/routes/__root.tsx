@@ -1,15 +1,13 @@
 import { HeadContent, Scripts, createRootRoute } from '@tanstack/react-router'
-import { TanStackRouterDevtoolsPanel } from '@tanstack/react-router-devtools'
-import { TanStackDevtools } from '@tanstack/react-devtools'
 
 import { useEffect, useState } from 'react'
-import Header from '../components/Header/Header'
-
-import DupHeader from '@/components/Header/DupHeader/DupHeader'
 
 import appCss from '../styles.css?url'
+import DupHeader from '@/components/Header/DupHeader/DupHeader'
+
 import Loader from '@/components/Loading/Loader'
 import NotFound from '@/components/NotFound/NotFound'
+import Footer from '@/components/Footer/Footer'
 
 export const Route = createRootRoute({
   head: () => ({
@@ -22,7 +20,7 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'TanStack Start Starter',
+        title: 'AlgoSphere',
       },
     ],
     links: [
@@ -62,19 +60,10 @@ function RootDocument({ children }: { children: React.ReactNode }) {
           <>
             <DupHeader />
             {children}
+            <Footer/>
+            
           </>
         )}
-        {/* <TanStackDevtools
-          config={{
-            position: 'bottom-right',
-          }}
-          plugins={[
-            {
-              name: 'Tanstack Router',
-              render: <TanStackRouterDevtoolsPanel />,
-            },
-          ]}
-        /> */}
         <Scripts />
       </body>
     </html>

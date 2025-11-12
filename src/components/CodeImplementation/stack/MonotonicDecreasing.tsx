@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import monotonicdecreasingPy from '@/components/code/python/stack/monotonic_decreasing.py?raw'
 import monotonicdecreasingJava from '@/components/code/java/stack/monotonic_decreasing.java?raw'
@@ -14,10 +14,9 @@ function MonotonicDecreasing() {
         javaCode={monotonicdecreasingJava}
         javascriptCode={monotonicdecreasingJs}
         cppCode={monotonicdecreasingCpp}
-        algorithmName={"Monotonic Decreasing"}
+        algorithmName={'Monotonic Decreasing'}
       />
     </div>
   )
 }
 export default MonotonicDecreasing
-

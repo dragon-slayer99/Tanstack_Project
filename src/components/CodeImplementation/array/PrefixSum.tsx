@@ -1,4 +1,4 @@
-import CodeTab from '@/components/CodeTab/CodeTab'
+import CodeTab from '@/components/CodeTab/CodeTab/CodeTab'
 
 import prefixsumPy from '@/components/code/python/array/prefix_sum.py?raw'
 import prefixsumJava from '@/components/code/java/array/prefix_sum.java?raw'
@@ -14,7 +14,7 @@ function PrefixSum() {
         javaCode={prefixsumJava}
         javascriptCode={prefixsumJs}
         cppCode={prefixsumCpp}
-        algorithmName={"Prefix Sum"}
+        algorithmName={'Prefix Sum'}
       />
     </div>
   )
