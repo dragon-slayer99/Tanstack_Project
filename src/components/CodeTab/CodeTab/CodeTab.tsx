@@ -23,13 +23,13 @@ function CodeTab({
   const renderTabContent = () => {
     switch (activeTab) {
       case 'python':
-        return <CodeBlock code={pythonCode} language={'python'} />
+        return <CodeBlock code={pythonCode} language={'py'} />
         break
       case 'java':
         return <CodeBlock code={javaCode} language={'java'} />
         break
       case 'javascript':
-        return <CodeBlock code={javascriptCode} language={'javascript'} />
+        return <CodeBlock code={javascriptCode} language={'js'} />
         break
       case 'cpp':
         return <CodeBlock code={cppCode} language={'cpp'} />

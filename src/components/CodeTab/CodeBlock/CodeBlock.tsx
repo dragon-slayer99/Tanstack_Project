@@ -9,22 +9,13 @@ import { useEffect, useState } from 'react'
 // import javascript from 'react-syntax-highlighter/dist/esm/languages/prism/javascript';
 // import styles from './CodeBlock.module.css'
 
-import { PrismAsyncLight as SyntaxHighlighter } from 'react-syntax-highlighter'
-import atomDark from 'react-syntax-highlighter/dist/esm/styles/prism/atom-dark.js'
-
-import python from 'react-syntax-highlighter/dist/esm/languages/prism/python.js'
-import cpp from 'react-syntax-highlighter/dist/esm/languages/prism/cpp.js'
-import java from 'react-syntax-highlighter/dist/esm/languages/prism/java.js'
-import javascript from 'react-syntax-highlighter/dist/esm/languages/prism/javascript.js'
+import {Code} from 'bright'
 
 import {CopyCheckIcon, CopyIcon} from 'lucide-react'
 import styles from './CodeBlock.module.css'
 
+Code.theme = "github-dark"
 
-SyntaxHighlighter.registerLanguage('python', python)
-SyntaxHighlighter.registerLanguage('cpp', cpp)
-SyntaxHighlighter.registerLanguage('java', java)
-SyntaxHighlighter.registerLanguage('javascript', javascript)
 
 function CodeBlock({ code, language }) {
   const [isMobile, setIsMobile] = useState(false);
@@ -66,13 +57,10 @@ function CodeBlock({ code, language }) {
       >
         {copied ? <CopyCheckIcon/> : <CopyIcon/>}
       </button>
-      <SyntaxHighlighter
-        language={language}
-        style={atomDark}
-        showLineNumbers={true}
-        wrapLongLines={isMobile} // Wrap only on mobile
-        wrapLines={isMobile}
-        customStyle={{
+      <Code
+        lang={language}
+        lineNumbers
+        style={{
           borderRadius: '8px',
           fontSize: isMobile ? '12px' : '16px',
           margin: 'auto',
@@ -84,7 +72,7 @@ function CodeBlock({ code, language }) {
         className={styles.codecontainer}
       >
         {code.trim()}
-      </SyntaxHighlighter>
+      </Code>
     </div>
   )
 }
